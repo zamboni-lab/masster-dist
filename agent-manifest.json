@@ -1,5 +1,5 @@
 {
-  "commit": "ebd193bd655e95bc2d9aa005c6fad393255d28c8",
+  "commit": "2950fe3d8f9e067a5a6ef0d027995469efc9ba98",
   "files": [
     {
       "path": "docs/agent/masster-agent-guide.md",
@@ -22,8 +22,8 @@
       "sha256": "b9e16e604247d648246d3bd4d246d7c6e535302dd2a6cdb8a4090c41f558c11c"
     }
   ],
-  "masster_version": "0.16.9",
-  "release_tag": "v0.16.9",
+  "masster_version": "0.16.10",
+  "release_tag": "v0.16.10",
   "schema_version": "1.0",
   "tool_contract": {
     "namespace": "masster.agent",
