@@ -142,6 +142,3 @@ Versioned, portable agent instructions are published with every release:
 - `skills/masster/`: portable MASSter skill for Codex-compatible agents.
 - `examples/agent/`: runnable `masster.agent` examples.
 - `agent-manifest.json`: version and checksum manifest for the current bundle.
-
-Download the matching `masster-agent-bundle-*.zip` from a release for
-reproducible or offline use.
