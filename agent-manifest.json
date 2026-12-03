@@ -1,13 +1,13 @@
 {
-  "commit": "2e3e5b2195e27efe399b188b7225cad7f5eca206",
+  "commit": "ab7241993251d3ad11eb2174001392022070786f",
   "files": [
     {
       "path": "docs/agent/masster-agent-guide.md",
-      "sha256": "b7e07eba87483fde4aafa455fdcd799df5745b6fdf9632ecd29c542fb21f4de4"
+      "sha256": "5ae633a7a221de68691e618df005ac982abff9e4d6ffa124d254abe7f68ca4c0"
     },
     {
       "path": "skills/masster/SKILL.md",
-      "sha256": "8e58d9a20b1f3680d79e8fbcf8356bd9054fa4b21e262c124ae353a542a4bf10"
+      "sha256": "54240668cfdede12f7d4e123a52ee7fc958986602fee2f9b2d462e0a2d8811ec"
     },
     {
       "path": "skills/masster/agents/openai.yaml",
