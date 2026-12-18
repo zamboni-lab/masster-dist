@@ -161,7 +161,7 @@ For end-to-end batch processing from raw files to a finished study
    `.sample5`; `sample_idx=` for multi-sample `.wiff`; `type="ztscan"` for
    ZTScan).
 2. `find_features(noise=..., chrom_fwhm=..., chrom_peak_snr=...)`. Starting
-   points: `noise` about 50 for TOF/SCIEX, 1e4-1e5 for Orbitrap; `chrom_fwhm`
+   points: leave `noise` unset and `snr` at 2.0 (TOF and Orbitrap); `chrom_fwhm`
    (seconds) about 0.5 for short gradients, 2.0 for a ~15 min gradient;
    `chrom_peak_snr` 5 (permissive) to 10 (strict). Other parameters are tested
    defaults: leave them unless there is a reason. Deisotoping is built in.

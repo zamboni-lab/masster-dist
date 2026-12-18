@@ -1,13 +1,13 @@
 {
-  "commit": "231104b712101bc32d0fc8ae77af0a7c00fb1722",
+  "commit": "604b678f26a058997bdb54ca7c6404e92394f8a0",
   "files": [
     {
       "path": "docs/agent/masster-agent-guide.md",
-      "sha256": "5ae633a7a221de68691e618df005ac982abff9e4d6ffa124d254abe7f68ca4c0"
+      "sha256": "2ae8ec6dc09e40bdeabfddf13c524c1d94cb50f8d6358fe0a8c422b7e60d6603"
     },
     {
       "path": "skills/masster/SKILL.md",
-      "sha256": "54240668cfdede12f7d4e123a52ee7fc958986602fee2f9b2d462e0a2d8811ec"
+      "sha256": "d4e91ce3888db38371503bf577d3ca9e74d0af972b6ff4dd5f9870b0f7d805cc"
     },
     {
       "path": "skills/masster/agents/openai.yaml",
@@ -22,8 +22,8 @@
       "sha256": "b9e16e604247d648246d3bd4d246d7c6e535302dd2a6cdb8a4090c41f558c11c"
     }
   ],
-  "masster_version": "0.17.0",
-  "release_tag": "v0.17.0",
+  "masster_version": "0.18.0",
+  "release_tag": "v0.18.0",
   "schema_version": "1.0",
   "tool_contract": {
     "namespace": "masster.agent",

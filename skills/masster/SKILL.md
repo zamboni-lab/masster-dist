@@ -28,7 +28,7 @@ prefer the guide and `help(...)` where they disagree.
     `1_processing.py`, `2_annotation.py`, `3_analysis.py`, `pyproject.toml`;
     keeps existing scripts) -> `test_only()`, `test_and_run()`, or
     `run(skip_study=...)`.
-  - `Sample`: `load()` -> `find_features(noise=, chrom_fwhm=, chrom_peak_snr=)`
+  - `Sample`: `load()` -> `find_features(chrom_fwhm=, chrom_peak_snr=)`
     -> optional `features_filter()` -> `find_adducts()`, `find_iso()` (not
     `find_isotopes`), `find_ms2()` -> `lib_load()` + `identify()` /
     `identify2()` (or `import_tima()` / `import_oracle()`) -> `save()` /
