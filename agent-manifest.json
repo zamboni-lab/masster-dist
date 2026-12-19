@@ -1,9 +1,9 @@
 {
-  "commit": "604b678f26a058997bdb54ca7c6404e92394f8a0",
+  "commit": "efa063345842b45338310570fbe98341c76e4129",
   "files": [
     {
       "path": "docs/agent/masster-agent-guide.md",
-      "sha256": "2ae8ec6dc09e40bdeabfddf13c524c1d94cb50f8d6358fe0a8c422b7e60d6603"
+      "sha256": "0e87e3e2615c58d1b51f8f982b8af90d22eb8183d1648c41676d69ff59b25010"
     },
     {
       "path": "skills/masster/SKILL.md",
@@ -22,8 +22,8 @@
       "sha256": "b9e16e604247d648246d3bd4d246d7c6e535302dd2a6cdb8a4090c41f558c11c"
     }
   ],
-  "masster_version": "0.18.0",
-  "release_tag": "v0.18.0",
+  "masster_version": "0.18.1",
+  "release_tag": "v0.18.1",
   "schema_version": "1.0",
   "tool_contract": {
     "namespace": "masster.agent",

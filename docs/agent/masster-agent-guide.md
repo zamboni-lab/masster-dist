@@ -133,14 +133,21 @@ a `Chromatogram`.
 For end-to-end batch processing from raw files to a finished study
 (*Wiki: Tutorial-Wizard*):
 
-1. `wiz = masster.Wizard(source=..., folder=..., polarity=None, num_cores=6)`.
-   `source` is searched recursively; polarity is detected when omitted.
+1. `wiz = masster.Wizard(source=..., folder=..., polarity=None, num_cores=6, peak_detection="mzforge")`.
+   `source` is searched recursively only if `search_subfolders=True`; polarity is
+   detected when omitted. `peak_detection` accepts `"mzforge"` (default; runs
+   single-pass native Rust `mzforge.export_features_sample5` — feature detection,
+   `z <= 2` isotopes, `z <= 2` adducts, HRMS-prioritized MS2 linking/scoring,
+   `.sample5` + `.mgf` export — with `plot_samples=False` by default, falling
+   back to `Sample.find_features(engine="mzforge")` or OpenMS `"legacy"` if
+   unavailable) or `"legacy"` (OpenMS, `plot_samples=True` by default). Both
+   engines default to scan-local `snr=2.0` (`noise=None`).
 2. `wiz.create_scripts()` writes `1_processing.py`, `2_annotation.py` (marimo
    notebook for loading and annotation), `3_analysis.py` (marimo notebook for
    differential analysis and plots), and `pyproject.toml` into `folder`.
    Existing scripts are kept individually so user edits survive re-runs
-   (`overwrite=True` replaces them). `noise` and `chrom_fwhm` are estimated from
-   one data file only when `1_processing.py` is written.
+   (`overwrite=True` replaces them). `chrom_fwhm` (and `noise` only when `snr=None`)
+   is estimated from one data file when `1_processing.py` is written.
 3. `wiz.test_only()` processes one file; `wiz.test_and_run()` tests then runs
    the full batch; `wiz.run(skip_study=False)` runs directly. The scripts can
    also be run as `uv run python 1_processing.py`. Processing resumes: files
@@ -160,11 +167,17 @@ For end-to-end batch processing from raw files to a finished study
 1. `sample = masster.Sample("run.raw")` (or `.wiff`, `.mzML`, `.mz5`,
    `.sample5`; `sample_idx=` for multi-sample `.wiff`; `type="ztscan"` for
    ZTScan).
-2. `find_features(noise=..., chrom_fwhm=..., chrom_peak_snr=...)`. Starting
-   points: leave `noise` unset and `snr` at 2.0 (TOF and Orbitrap); `chrom_fwhm`
-   (seconds) about 0.5 for short gradients, 2.0 for a ~15 min gradient;
-   `chrom_peak_snr` 5 (permissive) to 10 (strict). Other parameters are tested
-   defaults: leave them unless there is a reason. Deisotoping is built in.
+2. `find_features(chrom_fwhm=None, noise=None, snr=2.0, chrom_peak_snr=5.0, tol_ppm=None, *, engine="auto")`.
+   By default (`engine="auto"`), `mzforge` is used when installed (reading the
+   raw/mzML file on disk directly, or falling back automatically to `ms1_df`
+   when no source file is accessible), with automatic fallback to OpenMS
+   (`engine="legacy"`). Leave `chrom_fwhm`, `noise`, and `tol_ppm` unset (`None`)
+   for automatic per-file estimation in `mzforge`, or pin `chrom_fwhm` (seconds,
+   e.g. `0.5` for short gradients, `2.0` for ~15 min gradients) across a study;
+   `chrom_peak_snr` `5.0` (permissive) to `10.0` (strict). For fast MS1-free
+   loading with `mzforge`, use `sample.load_noms1("run.wiff2")` (or
+   `Sample("run.wiff2", cachelevel=[2])`) before `sample.find_features()`.
+   Deisotoping is built in.
 3. Optionally filter: `features_filter(coherence=0.4, prominence_scaled=2.0)`
    (keeps matching features) or `features_filter(features_select(...))`;
    `features_delete(features_select(...))` removes them. Use the canonical
