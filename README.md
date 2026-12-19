@@ -1,6 +1,10 @@
-<div align="center">
-  <img src="masster.jpg" alt="MASSter Logo" width="200">
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/masster-lockup-dark-transparent.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/masster-lockup-light-transparent.svg">
+    <img alt="MASSter" src="docs/assets/masster-lockup-light-transparent.svg" height="96">
+  </picture>
+</p>
 
 **MASSter** is a Python package for the analysis of metabolomics experiments by LC-MS/MS data, with a main focus on the challenging tasks of untargeted and large-scale studies. MASSter is actively used, maintained, and developed by the Zamboni Lab at ETH Zurich. The project started in 2025 because many needs were unmet by common software packages (mzMine, MS-DIAL, W4, etc.), such as performance, scalability, sensitivity, robustness, speed, rapid implementation of new features, and integration into ETL systems. As of March 2026, the codebase included ~100,000 lines of code and a wide range of possibilities. MASSter has become the workhorse for all of our work, from R&D to routine analyses, from small to large-scale studies, from DDA to DIA, across all vendors.
 
