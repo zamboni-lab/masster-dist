@@ -1,155 +1,217 @@
-# Masster Noncommercial and Commercial Services License 1.0.0
+Copyright (c) 2026 ETH Zurich (Zamboni Lab). All rights reserved.
+
+# MASSter Noncommercial License 1.0
 
 ## Acceptance
 
-In order to get any license under these terms, you must agree to them as
-both strict obligations and conditions to all your licenses.
+In order to receive any license under these terms, you must agree to them as
+both strict obligations and conditions to all of your rights under this
+License. By downloading, installing, copying, importing, or executing the
+Software, you agree to be bound by these terms.
 
-## Copyright License
+## Grant of Limited License
 
-The licensor grants you a copyright license for the software to do
-everything you might do with the software that would otherwise infringe
-the licensor's copyright in it for any permitted purpose. However, you
-may only distribute the software according to [Distribution
-License](#distribution-license) and make changes or new works based on
-the software according to [Changes and New Works License](#changes-and-new-works-license).
+Subject to your strict compliance with these terms, the Licensor grants you a
+non-exclusive, non-transferable, non-sublicensable, revocable, royalty-free
+license to download, install, import, and execute the distributed `masster`
+software — including Python packages and wheels (`masster-*.whl`), obfuscated
+or compiled modules, scripts, interactive dashboards, and accompanying
+documentation (collectively, the "Software") — solely for a permitted purpose
+as defined below.
 
-## Distribution License
+No license is granted to modify, patch, create derivative works of, or
+redistribute the Software.
 
-The licensor grants you an additional copyright license to distribute
-copies of the software. Your license to distribute covers distributing
-the software with changes and new works permitted by [Changes and New
-Works License](#changes-and-new-works-license).
+## Permitted Noncommercial Purposes
 
-## Notices
+Subject to all limitations and exclusions in these terms, strictly
+noncommercial academic research, education, teaching, and personal study or
+hobby use — with zero commercial purpose, revenue generation, or fee-charging
+— are permitted purposes.
 
-You must ensure that anyone who gets a copy of any part of the software
-from you also gets a copy of these terms or the URL for them above, as
-well as copies of any plain-text lines beginning with `Required Notice:`
-that the licensor provided with the software. For example:
+Personal use for research, experiment, and testing for the benefit of public
+knowledge, personal study, private entertainment, hobby projects, or amateur
+pursuits, without any anticipated commercial application, compensation, or
+fee-charging, is use for a permitted purpose.
 
-> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+For clarity, **any use by or on behalf of a For-Profit Entity — including
+internal R&D, testing, evaluation, validation, or benchmarking — is NOT a
+permitted purpose** and requires a separate written evaluation or commercial
+license from ETH Zurich / ETH transfer.
 
-## Changes and New Works License
+## Noncommercial Organizations and Fee-for-Service Prohibition
 
-The licensor grants you an additional copyright license to make changes
-and new works based on the software for any permitted purpose.
+Use by any charitable organization, educational institution, public research
+organization, public safety or health organization, environmental protection
+organization, or government institution is use for a permitted purpose only to
+the extent that the use is NOT:
 
-## Patent License
+- for or on behalf of a For-Profit Entity;
+- funded, sponsored, or subsidized by a For-Profit Entity, in whole or in
+  part, for that entity's commercial benefit;
+- **Fee-for-Service Use** — including any paid, billed, contracted, consulting,
+  hosted, analytical, core-facility, recharge-center, or fee-for-service
+  offering provided to any third party or customer, whether for-profit or
+  non-profit (including academic core facilities billing other laboratories or
+  universities, non-profit contract research organizations, hospitals, or
+  government entities);
+- intended, in whole or in part, to produce results, deliverables, feature
+  tables, spectral libraries, reports, analyses, data, or other outputs for
+  commercial benefit, sale, commercial licensing, or commercial exploitation;
+- used, even by individuals or academic groups prior to incorporation, to
+  develop commercial products or services, form or support a commercial
+  spin-off, sell or commercially license datasets or spectral libraries, or
+  train, fine-tune, or validate commercial AI/ML models or competing software;
+  or
+- clinical, medical, diagnostic, or patient-care use (even by non-profit
+  hospitals, clinics, or public health organizations).
 
-The licensor grants you a patent license for the software that covers
-patent claims the licensor can license, or becomes able to license, that
-you would infringe by using the software.
-
-## Noncommercial Purposes
-
-Subject to the limitations and exclusions in these terms, any
-noncommercial purpose is a permitted purpose.
-
-## Personal Uses
-
-Personal use for research, experiment, and testing for the benefit of
-public knowledge, personal study, private entertainment, hobby projects,
-amateur pursuits, or religious observance, without any anticipated
-commercial application, is use for a permitted purpose.
-
-## Noncommercial Organizations
-
-Use by any charitable organization, educational institution, public
-research organization, public safety or health organization,
-environmental protection organization, or government institution is use
-for a permitted purpose only to the extent that the use is not:
-
-- for or on behalf of a for-profit entity;
-- funded, sponsored, or subsidized by a for-profit entity for that
-	entity's benefit;
-- provided as a paid service, contract research service, consulting
-	service, analytical service, or other fee-for-service offering to a
-	for-profit entity; or
-- intended primarily to produce results, deliverables, reports,
-	analyses, data, or other outputs for the commercial benefit of a
-	for-profit entity.
-
-Any such use is not a permitted purpose and requires a separate
-commercial license from the licensor.
+Any such use is not a permitted purpose and requires a separate written
+commercial license from the Licensor.
 
 ## Commercial Services
 
-Use of the software by any person or entity to provide paid, sponsored,
-contracted, or fee-for-service services to or for the benefit of a
-for-profit entity is not a permitted purpose, including where the user is
-otherwise a charitable organization, educational institution, public
-research organization, public safety or health organization,
+Use of the Software by any person or entity for **Commercial Use** or
+**Fee-for-Service Use** — including to provide paid, billed, sponsored,
+contracted, consulting, hosted, analytical, core-facility, recharge-center, or
+fee-for-service services to any third party or customer, whether for-profit or
+non-profit — is strictly prohibited and is not a permitted purpose, including
+where the user is otherwise a charitable organization, educational institution,
+public research organization, public safety or health organization,
 environmental protection organization, or government institution.
 
-For clarity, a use is for the benefit of a for-profit entity if the
-for-profit entity pays for, funds, sponsors, commissions, receives, or
-commercially exploits the service, its outputs, or work derived from it.
+For clarity, a use is for the benefit of a For-Profit Entity if the For-Profit
+Entity pays for, funds, sponsors, commissions, receives, or commercially
+exploits the service, its outputs, or work derived from it.
 
-To obtain a commercial license for such use, contact the licensor.
+## Restrictions on Redistribution, Modification, Reverse Engineering, and Circumvention
+
+You may NOT, directly or indirectly:
+
+1. **Redistribute or Host**: Redistribute, mirror, sublicense, resell, lease,
+   bundle, embed in commercial hardware or software, or host the Software
+   (including via any web portal, API, cloud workflow, or SaaS wrapper) for
+   third-party access without prior written permission from the Licensor.
+2. **Modify or Patch**: Modify, alter, patch, or create derivative works based
+   on the Software, including its Python packages, obfuscated or compiled
+   modules, scripts, or dashboards.
+3. **Reverse Engineer or Extract Internals**: Decompile, disassemble,
+   de-obfuscate, reverse-engineer, or attempt to derive or extract the
+   underlying source code, algorithms, obfuscated Python modules or bytecode,
+   native extensions, or internal parameters of the Software, except to the
+   extent such restriction is expressly prohibited by mandatory applicable law.
+4. **Circumvent Controls**: Bypass, disable, spoof, tamper with, or automate
+   around any obfuscation, integrity, licensing, or access controls
+   incorporated into the Software.
+
+## Third-Party Open-Source Components
+
+The Software incorporates third-party open-source libraries distributed under
+their own licenses (including `pyOpenMS` under the BSD 3-Clause License and
+other open-source Python packages). Attribution notices and license information
+for those components are provided in `THIRD_PARTY_NOTICES.md`. Nothing in
+these terms restricts any rights granted directly to you by third-party authors
+under their respective open-source licenses.
+
+## Attribution
+
+Any academic publication, preprint, presentation, thesis, or report that
+includes data, feature tables, studies, visualizations, or results generated
+with the Software shall acknowledge `MASSter` (Zamboni Lab, ETH Zurich).
 
 ## Fair Use
 
-You may have "fair use" rights for the software under the law. These
-terms do not limit them.
+You may have statutory "fair use" or mandatory research rights under
+applicable law. These terms do not limit rights that cannot be waived by
+contract.
 
 ## No Other Rights
 
-These terms do not allow you to sublicense or transfer any of your
-licenses to anyone else, or prevent the licensor from granting licenses
-to anyone else. These terms do not imply any other licenses.
+These terms do not allow you to sublicense or transfer any of your licenses to
+anyone else, or prevent the Licensor from granting licenses to anyone else.
+These terms do not imply any other licenses, including any trademark rights.
 
 ## Patent Defense
 
-If you make any written claim that the software infringes or contributes
-to infringement of any patent, your patent license for the software
-granted under these terms ends immediately. If your company makes such a
-claim, your patent license ends immediately for work on behalf of your
-company.
+If you make any written claim that the Software infringes or contributes to
+infringement of any patent, all of your licenses under these terms end
+immediately. If your company makes such a claim, all of your licenses end
+immediately for work on behalf of your company.
 
-## Violations
+## Violations and Termination
 
-The first time you are notified in writing that you have violated any of
-these terms, or done anything with the software not covered by your
-licenses, your licenses can nonetheless continue if you come into full
-compliance with these terms, and take practical steps to correct past
-violations, within 32 days of receiving notice. Otherwise, all your
-licenses end immediately.
+All of your licenses end immediately without notice if you violate any of the
+prohibitions in "Restrictions on Redistribution, Modification, Reverse
+Engineering, and Circumvention" or engage in deliberate unauthorized
+Commercial Use or Fee-for-Service Use.
 
-## No Liability
+For any other inadvertent violation, the first time you are notified in
+writing, your licenses can continue if you come into full compliance with
+these terms and take practical steps to correct past violations within 32 days
+of receiving notice; otherwise, all of your licenses end immediately.
 
-As far as the law allows, the software comes as is, without any warranty
-or condition, and the licensor will not be liable to you for any damages
-arising out of these terms or the use or nature of the software, under
-any kind of legal claim.
+## No Warranty and No Liability
+
+THE SOFTWARE IS EXPERIMENTAL, IS NOT LICENSED OR APPROVED FOR CLINICAL,
+MEDICAL, DIAGNOSTIC, OR PATIENT-CARE USE, AND IS PROVIDED "AS IS", WITHOUT
+WARRANTY OR CONDITION OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WITHOUT
+LIMITATION ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+DATA FIDELITY, ACCURACY OF FEATURE DETECTION OR ANNOTATIONS, OR
+NON-INFRINGEMENT.
+
+AS FAR AS THE LAW ALLOWS, THE LICENSOR, THE AUTHORS, ZAMBONI LAB, AND ETH
+ZURICH WILL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING OUT OF THESE TERMS OR THE
+USE OR NATURE OF THE SOFTWARE, UNDER ANY KIND OF LEGAL CLAIM.
+
+## Commercial Licensing and Governing Law
+
+To obtain a commercial, enterprise, OEM, evaluation, clinical, or
+fee-for-service license, contact Zamboni Lab / ETH transfer at ETH Zurich.
+
+These terms are governed by the substantive laws of Switzerland, excluding its
+conflict-of-laws rules. Exclusive place of jurisdiction is Zurich, Switzerland.
 
 ## Definitions
 
-The licensor is the individual or entity offering these terms, and the
-software is the software the licensor makes available under these terms.
-
-You refers to the individual or entity agreeing to these terms.
-
-Your company is any legal entity, sole proprietorship, or other kind of
-organization that you work for, plus all organizations that have control
-over, are under the control of, or are under common control with that
-organization. Control means ownership of substantially all the assets of
-an entity, or the power to direct its management and policies by vote,
-contract, or otherwise. Control can be direct or indirect.
-
-Your licenses are all the licenses granted to you for the software under
-these terms.
-
-Commercial use means any use of the software:
-
-- by or for a for-profit entity;
-- in exchange for compensation, fees, sponsored funding, or other
-	consideration from a for-profit entity; or
-- to provide services, outputs, or deliverables for the business,
-	commercial, operational, or product-development benefit of a
-	for-profit entity.
-
-Commercial use is not a permitted purpose under these terms.
-
-Use means anything you do with the software requiring one of your
-licenses.
+- **Commercial Use** means any use of the Software:
+  - by or on behalf of a For-Profit Entity (including internal R&D, testing,
+    evaluation, validation, or benchmarking);
+  - that constitutes Fee-for-Service Use;
+  - funded, sponsored, or subsidized, in whole or in part, for commercial
+    benefit;
+  - to provide services, outputs, feature tables, spectral libraries, or
+    deliverables for business, commercial, operational, or product-development
+    benefit, in whole or in part;
+  - to develop commercial products or services, form or support a commercial
+    spin-off (including prior to incorporation), sell or commercially license
+    datasets or spectral libraries, or train, fine-tune, or validate commercial
+    AI/ML models or competing software; or
+  - for clinical, medical, diagnostic, or patient-care purposes.
+  Commercial Use is not a permitted purpose under these terms.
+- **Fee-for-Service Use** means any use of the Software in exchange for direct
+  or indirect payment, fees, recharge-center billing, core-facility billing,
+  contract or consulting compensation, subscription revenue, or other financial
+  consideration, regardless of whether the provider or the recipient is a
+  For-Profit Entity or a non-profit, academic, hospital, or government entity.
+  Fee-for-Service Use is not a permitted purpose under these terms.
+- **For-Profit Entity** means any corporation, limited liability company,
+  partnership, sole proprietorship, freelance or independent contractor acting
+  for commercial purposes, commercial subsidiary or spin-off, or other entity
+  organized or operated for profit, together with all entities that control,
+  are controlled by, or are under common control with it. **Control** means
+  ownership of substantially all the assets of an entity, or the power to
+  direct its management and policies by vote, contract, or otherwise (direct or
+  indirect).
+- **Licensor** means ETH Zurich (Swiss Federal Institute of Technology Zurich),
+  acting through Zamboni Lab / ETH transfer.
+- **Software** means the distributed `masster` software, including Python
+  packages and wheels (`masster-*.whl`), obfuscated or compiled modules,
+  scripts, interactive dashboards, and accompanying documentation.
+- **Use** means anything you do with the Software requiring a license under
+  these terms.
+- **You** refers to the individual or entity agreeing to these terms.
+- **Your company** means any legal entity, sole proprietorship, or other kind
+  of organization that you work for, plus all organizations that have control
+  over, are under the control of, or are under common control with that
+  organization.
