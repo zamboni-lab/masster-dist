@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/masster-lockup-dark-transparent.svg">
-    <source media="(prefers-color-scheme: light)" srcset="docs/assets/masster-lockup-light-transparent.svg">
-    <img alt="MASSter" src="docs/assets/masster-lockup-light-transparent.svg" height="96">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/masster-dist/main/docs/assets/masster-lockup-dark-transparent.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/masster-dist/main/docs/assets/masster-lockup-light-transparent.svg">
+    <img alt="MASSter" src="https://raw.githubusercontent.com/zamboni-lab/masster-dist/main/docs/assets/masster-lockup-light-transparent.svg" height="96">
   </picture>
 </p>
 
