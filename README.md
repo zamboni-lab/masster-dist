@@ -124,9 +124,10 @@ More extensive documentation lives in the GitHub wiki:
 - **Source code access**: The source code in the public distribution is currently obfuscated. We remain committed to providing full access to the software's functionality and ensuring reproducibility of scientific results. We may explore alternative distribution models in the future that better balance openness with sustainability of the project. Access to source code may be granted for collaboration.
 
 ## License
-The full `masster` package is licensed under the Masster Noncommercial License 1.0.0. See [LICENSE](LICENSE) for full terms.
-Noncommercial use is permitted under this license. Any commercial use requires a separate commercial license from the Zamboni Lab at ETH Zurich.
-Noncommercial use does not include services performed for the benefit of for-profit entities, including paid, sponsored, contracted, consulting, or other fee-for-service work by nonprofit or academic core facilities. See the `Noncommercial Organizations` and `Commercial Services` sections in [LICENSE](LICENSE).
+Copyright (c) 2026 ETH Zurich (Zamboni Lab). All rights reserved.
+
+The full `masster` package is licensed under the **MASSter Noncommercial License 1.0**. See [LICENSE](LICENSE) for full terms.
+Strictly noncommercial academic research, education, and personal study use only. Any for-profit, commercial, fee-for-service (including core-facility or recharge-center billing, whether for-profit or non-profit), or clinical/diagnostic use — as well as redistribution, modification, or reverse engineering — is prohibited without a separate written commercial license from Zamboni Lab / ETH transfer at ETH Zurich.
 
 The `masster-light` version is open-source and licensed under AGPLv3.
 
